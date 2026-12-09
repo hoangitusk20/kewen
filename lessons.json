@@ -18,5 +18,15 @@
     "desc": "Trò chơi khởi động · 课文 · 生词 · 练习 · Trò chơi · Bài tập về nhà",
     "path": "HSK1/8.html",
     "tags": ["mua bán", "trái cây", "hỏi giá", "mặc cả", "tiền bạc"]
+  },
+  {
+    "id": "hsk2-thi-thu-h20901",
+    "level": "HSK2",
+    "lesson": 1,
+    "title": "HSK 2 · Thi thử H20901",
+    "subtitle": "Đề thi thử HSK 2 – H20901",
+    "desc": "Nghe 35 câu · Đọc 25 câu · Tính giờ 47 phút · Chấm điểm tự động",
+    "path": "kaoshi/HSK2_H20901_thi_thu-2.html",
+    "tags": ["thi thử", "H20901", "nghe", "đọc"]
   }
 ]
